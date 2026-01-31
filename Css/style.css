@@ -1,0 +1,228 @@
+:root {
+    --accent-gold: #D4AF37;
+    --nav-bg-solid: #121418;
+    --off-white: #FAF9F6;
+    --dark-card: #1a1d23;
+}
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background: var(--off-white); 
+    overflow-x: hidden; 
+    scroll-behavior: smooth; 
+    line-height: 150%; 
+}
+
+h1, h2, h3, h4 { 
+    font-family: 'Marcellus', serif; 
+    line-height: 120%; 
+}
+
+
+.navbar { 
+    background: transparent; 
+    transition: all 0.4s ease; 
+    padding: 20px 0; 
+    z-index: 1000; 
+}
+
+.navbar.scrolled { 
+    background: var(--nav-bg-solid); 
+    padding: 10px 0; 
+    border-bottom: 1px solid var(--accent-gold); 
+}
+
+.navbar-brand { 
+    font-family: 'Marcellus', serif; 
+    font-size: 22.4px; 
+    letter-spacing: 9%; 
+    color: white !important; 
+    line-height: 110%;
+}
+
+.nav-link { 
+    color: rgba(255, 255, 255, 0.8) !important; 
+    font-weight: 600; 
+    font-size: 12px; 
+    letter-spacing: 8.3%; 
+    text-transform: uppercase;
+    padding: 8px 16px !important; 
+    line-height: 200%;
+}
+
+.nav-link:hover { 
+    color: var(--accent-gold) !important; 
+}
+
+.btn-nav-gold { 
+    background: linear-gradient(135deg, var(--accent-gold) 0%, #A6801E 100%); 
+    color: white !important; 
+    padding: 8px 20px; 
+    font-weight: 700; 
+    border: none; 
+    border-radius: 5px; 
+    font-size: 14px; 
+    text-decoration: none;
+    display: inline-block;
+    line-height: 150%;
+}
+
+.btn-navgold{
+    background: linear-gradient(135deg, var(--accent-gold) 0%, #A6801E 100%); 
+    color: white !important; 
+    padding: 8px 20px; 
+    font-weight: 700; 
+    border: none; 
+    border-radius: 0; 
+    font-size: 13px; 
+    text-decoration: none;
+    display: inline-block;
+    line-height: 120%;
+}
+
+.offcanvas { 
+    background-color: var(--nav-bg-solid) !important; 
+    width: 280px !important; 
+}
+
+.offcanvas-header { 
+    border-bottom: 1px solid #A6801E; 
+}
+
+.hero-section { 
+    height: 85vh; 
+    position: relative;
+    min-height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('../Image/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.booking-card {
+    background: white; 
+    padding: 35px; 
+    margin-top: -70px; 
+    position: relative; 
+    z-index: 10;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.1); 
+    border-bottom: 4px solid var(--accent-gold);
+}
+
+.form-control, .form-select { 
+    border: none; 
+    border-bottom: 1px solid #eee; 
+    border-radius: 0; 
+    padding: 10px 0; 
+    font-weight: 600; 
+    font-size: 14.4px; 
+    line-height: 140%;
+}
+
+.form-control:focus { 
+    box-shadow: none; border-color: var(--accent-gold); 
+}
+
+.feature-box { 
+    padding: 30px; 
+    transition: 0.3s; 
+    height: 100%; 
+    border-radius: 8px; 
+    line-height: 160%;
+}
+
+.feature-box:hover { 
+    background: white; 
+    transform: translateY(-5px); 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05); 
+    cursor: pointer;
+}
+
+.icon-gold { 
+    color: var(--accent-gold); 
+    font-size: 35.2px; 
+    margin-bottom: 15px; 
+    display: block; 
+}
+
+
+.tour-tile { 
+    position: relative; 
+    height: 380px; 
+    overflow: hidden; 
+    border-radius: 4px; 
+    margin-bottom: 24px; 
+    cursor: pointer;
+}
+
+.tour-tile img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: 0.6s; 
+}
+
+.tour-tile:hover img { 
+    transform: scale(1.1); }
+
+.tour-overlay {
+    position: absolute; 
+    inset: 0; 
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    display: flex; 
+    flex-direction: column; 
+    justify-content: flex-end; 
+    padding: 25px; 
+    color: white;
+    line-height: 130%;
+    cursor: pointer;
+}
+
+.contact-container { 
+    background: white; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    box-shadow: 0 50px 100px rgba(0,0,0,0.05); 
+}
+
+.contact-sidebar { 
+    background: var(--nav-bg-solid); 
+    color: white; 
+    padding: 60px; 
+    line-height: 150%;
+}
+
+.contact-form-area { 
+    padding: 60px; 
+}
+
+.contact-method { 
+    display: flex; 
+    align-items: center; 
+    margin-bottom: 30px; 
+}
+
+.contact-method .iconify { 
+    font-size: 24px; 
+    color: var(--accent-gold); 
+    margin-right: 20px; 
+}
+
+.Est{
+   color: var(--accent-gold); 
+   letter-spacing: 5px;
+}
+
+@media (max-width: 991px) { 
+
+    .contact-sidebar, .contact-form-area { 
+        padding: 40px; 
+    }
+
+    .navbar-brand { 
+        font-size: 17.6px; 
+        letter-spacing: 11%; 
+    }
+}
